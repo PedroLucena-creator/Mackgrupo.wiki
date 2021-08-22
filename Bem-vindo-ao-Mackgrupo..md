@@ -1,3 +1,0 @@
-# Nossa empresa tem como objetivo.........
-
-***

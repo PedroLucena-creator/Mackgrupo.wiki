@@ -18,7 +18,7 @@ Vamos criar um aplicativo com o objetivo de vendas de equipamentos eletrônicos,
 
 
 # Integrantes
-
+![neymar](https://c.tenor.com/PKKCAakpBZIAAAAM/neyney-neymar.gif)
 ### Cássio Mellem
 * Quarto período de Ciência da Computação || Mackenzie
 * Interesse em computação natural.
@@ -33,7 +33,6 @@ Vamos criar um aplicativo com o objetivo de vendas de equipamentos eletrônicos,
 ***
 
 ### Pedro Lopes de Lucena
-![neymar](https://c.tenor.com/PKKCAakpBZIAAAAM/neyney-neymar.gif)
 * Quarto período de Ciência da Computação || Mackenzie
 * Interesse em computação natural.
 * Pro-player de valorant.

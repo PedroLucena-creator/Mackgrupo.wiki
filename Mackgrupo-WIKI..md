@@ -9,12 +9,7 @@ Vamos criar um aplicativo com o objetivo de vendas de equipamentos eletrônicos,
 * Acessórios.
 * Caixa de Som.
 
-
 ***
-
-
-
-
 
 
 # Integrantes

@@ -20,4 +20,7 @@ Portanto, o mercado de eletrônicos online é um dos ramos mais lucrativos que a
 6. Fornecedor leva os produtos para a transportadora.
 7. Transportadora envia os produtos para o cliente.  
 
+### Fluxograma do negócio:
+![fluxograma](https://cdn.discordapp.com/attachments/696553897556181115/881672296404762675/unknown.png)
+
 

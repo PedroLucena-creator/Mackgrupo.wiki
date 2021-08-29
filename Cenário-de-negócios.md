@@ -12,13 +12,15 @@ Portanto, o mercado de eletrônicos online é um dos ramos mais lucrativos que a
 * Transportadora
 
 ### Atividades do negócio:
-1. Cliente faz o cadastro no site.
-2. Cliente escolhe os produtos.
-3. Cliente realiza o pagamento.
-4. Fornecedor recebe o pedido.
-5. Fornecedor separa os produtos.
-6. Fornecedor leva os produtos para a transportadora.
-7. Transportadora envia os produtos para o cliente.  
+1. Cliente entra no site.
+2. Cliente faz o cadastro no site.
+3. Cliente escolhe os produtos.
+4. Fornecedor verifica se há no estoque.
+5. Cliente realiza o pagamento.
+6. Fornecedor recebe o pedido.
+7. Fornecedor separa os produtos.
+8. Fornecedor leva os produtos para a transportadora.
+9. Transportadora envia os produtos para o cliente.  
 
 ### Fluxograma do negócio:
 ![fluxograma](https://cdn.discordapp.com/attachments/696553897556181115/881672296404762675/unknown.png)

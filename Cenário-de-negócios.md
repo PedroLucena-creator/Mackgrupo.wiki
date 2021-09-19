@@ -30,8 +30,16 @@ Portanto, o mercado de eletrônicos online é um dos ramos mais lucrativos que a
 
 ***
 ## Dicionário de dados:
-* Atores:
-    * Cliente:
+* Cliente: 
+    * Escolhe o produto: Dentro do site, cliente escolhe o produto que deseja. 
+    * Realiza o pagamento: Cliente compra o produto.
+* Fornecedor:
+    * Recebe o pedido: Após cliente realizar a compra, fornecedor recebe os dados.
+    * Envia os produtos para a transportadora: O fornecedor separa os produtos e leva para a transportadora.
+* Transportadora: 
+    * Entrega os produtos: Ao receber os produtos, a transportadora os entrega no endereço do comprador.           
+           
+
 
 
 

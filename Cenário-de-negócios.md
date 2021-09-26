@@ -39,9 +39,33 @@ Portanto, o mercado de eletrônicos online é um dos ramos mais lucrativos que a
 * Transportadora: 
     * Entrega os produtos: Ao receber os produtos, a transportadora os entrega no endereço do comprador.           
            
+### Especificação de casos de uso:
+## Realiza pedido:
+* Feito por Pedro Lopes de Lucena
+* Ator: Cliente
+* Pré-condição: Cliente deve estar cadastrado no site.
+* Pós-condição: Produto entregue na casa do cliente.
+### Fluxo Principal
 
+Ator                               | Sistema
+-----------|--------
+1-Cliente realiza cadastro no site | 2-Sistema aprova cadastro
+3-Cliente busca o produto desejado | 4-Sistema verifica se tem no estoque
+5-Cliente compra o produto| 6-Sistema aprova a compra
 
+### Fluxo Alternativo
+* Falha no cadastro
 
+Ator | Sistema
+-----|-------
+1-Cliente tenta realizar cadastro no site | 2-Sistema não aprova o cadastro
+ .               |  3-Email já registrado
 
+* Falha na compra
 
+Ator                               | Sistema
+-----------|--------
+1-Cliente realiza cadastro no site | 2-Sistema aprova cadastro
+3-Cliente busca o produto desejado | 4-Sistema verifica se tem no estoque
+5-Cliente compra o produto| 6-Sistema não aprova o pagamento
 

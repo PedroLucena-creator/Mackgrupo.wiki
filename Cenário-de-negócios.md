@@ -101,7 +101,8 @@ Ator                               | Sistema
 5-Transportadora entrega o produto para o cliente | 6-Sistema notifica o cliente que o produto chegou
 
 ### Fluxo Alternativo
-* Endereço não corresponde com o cadastro do cliente
+* Endereço não corresponde com o cadastro do cliente 
+
 Ator                               | Sistema
 -----------|--------
 1-Transportadora recebe o produto da fornecedora | 2-Sistema notifica o cliente que o produto chegou na transportadora

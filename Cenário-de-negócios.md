@@ -82,7 +82,8 @@ Ator                               | Sistema
 5-Fornecedora envia produto para transportadora | 6-Sistema notifica cliente que o produto foi enviado para transportadora
 
 ### Fluxo Alternativo
-* Sem produto no estoque 
+* Sem produto no estoque
+ 
 Ator                               | Sistema
 -----------|--------
 1-Fornecedora faz o inventário do estoque | 2-Sistema baixa o inventário para o site

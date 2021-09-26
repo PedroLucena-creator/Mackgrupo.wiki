@@ -69,3 +69,33 @@ Ator                               | Sistema
 3-Cliente busca o produto desejado | 4-Sistema verifica se tem no estoque
 5-Cliente compra o produto| 6-Sistema não aprova o pagamento
 
+## Fornece o produto:
+* Feito por João Paulo Bulhões Pequeno
+* Ator: Fornecedor
+* Pré-condição: Ter o produto no estoque.
+* Pós-condição: Levar o produto para transportadora.
+### Fluxo Principal
+Ator                               | Sistema
+-----------|--------
+1-Fornecedora faz o inventário do estoque | 2-Sistema baixa o inventário para o site
+3-Fornecedora recebe o pedido do cliente | 4-Sistema confirma que tem o produto 
+5-Fornecedora envia produto para transportadora | 6-Sistema notifica cliente que o produto foi enviado para transportadora
+
+### Fluxo Alternativo
+* Sem produto no estoque 
+Ator                               | Sistema
+-----------|--------
+1-Fornecedora faz o inventário do estoque | 2-Sistema baixa o inventário para o site
+3-Fornecedora recebe o pedido do cliente | 4-Sistema informa ao cliente que não tem o produto
+
+## Transporte:
+* Feito por Cássio Luis Junqueira Mellem Filho
+* Ator: Transportadora
+* Pré-condição: Ter o produto.
+* Pós-condição: Produto chega na casa do cliente.
+### Fluxo Principal
+Ator                               | Sistema
+-----------|--------
+1-Transportadora recebe o produto da fornecedora | 2-Sistema notifica o cliente que o produto chegou na transportadora
+3-Transportadora sai para rota de entrega | 4-Sistema notifica o cliente que a transportadora saiu para rota de entrega 
+5-Transportadora entrega o produto para o cliente | 6-Sistema notifica o cliente que o produto chegou

@@ -111,7 +111,7 @@ Ator                               | Sistema
 5-Transportadora não encontra o endereço do cliente | 6-Sistema notifica o cliente que o endereço não corresponde com o cadastro
 
 ### Diagrama de Classes de Domínio
-![diagrama](https://cdn.discordapp.com/attachments/751084389315903538/894307275500585000/unknown.png)
+![diagrama](https://cdn.discordapp.com/attachments/751084389315903538/894314773930475550/unknown.png)
 
 ### Dicionário de Dados
 * Cliente:

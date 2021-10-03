@@ -114,3 +114,15 @@ Ator                               | Sistema
 ![diagrama](https://cdn.discordapp.com/attachments/751084389315903538/894307275500585000/unknown.png)
 
 ### Dicionário de Dados
+* Cliente:
+   * Atributos: Email, endereço, nome, senha e identidade.
+   * Associação: Faz um pedido, realiza o pagamento e recebe a entrega  da transportadora.
+* Pedido:
+   * Atributos: Preço, número e produto.
+   * Associação: Envia ao fornecedor, gera um pagamento.
+* Fornecedor:
+   * Atributos: Nome, email, número do estoque.
+   * Associação: Recebe o pedido e fornece para a transportadora.
+* Transportadora:
+   * Atributos: CNPJ
+   * Associação: Recebe os produtos do fornecedor e os envia para o endereço do cliente.

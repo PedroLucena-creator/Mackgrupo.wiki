@@ -109,3 +109,6 @@ Ator                               | Sistema
 1-Transportadora recebe o produto da fornecedora | 2-Sistema notifica o cliente que o produto chegou na transportadora
 3-Transportadora sai para rota de entrega | 4-Sistema notifica o cliente que a transportadora saiu para rota de entrega 
 5-Transportadora não encontra o endereço do cliente | 6-Sistema notifica o cliente que o endereço não corresponde com o cadastro
+
+### Diagrama de Classes de Domínio
+![diagrama](https://cdn.discordapp.com/attachments/751084389315903538/894307275500585000/unknown.png)

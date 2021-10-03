@@ -126,3 +126,6 @@ Ator                               | Sistema
 * Transportadora:
    * Atributos: CNPJ
    * Associação: Recebe os produtos do fornecedor e os envia para o endereço do cliente.
+* Pagamento:
+   * Atributos: Valor e produtos.
+   * Composição: Boleto, cartão e TED.

@@ -112,3 +112,5 @@ Ator                               | Sistema
 
 ### Diagrama de Classes de Domínio
 ![diagrama](https://cdn.discordapp.com/attachments/751084389315903538/894307275500585000/unknown.png)
+
+### Dicionário de Dados

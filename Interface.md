@@ -1,9 +1,9 @@
 # Caso de Uso: Cliente
 * Feito por Pedro Lopes de Lucena
 
-![Cliente1](https://cdn.discordapp.com/attachments/751084389315903538/901966434475855942/unknown.png)
-![Cliente2](https://cdn.discordapp.com/attachments/751084389315903538/901966655020732436/unknown.png)
-![Cliente3](https://cdn.discordapp.com/attachments/751084389315903538/901966740001550336/unknown.png)
+![Cliente1](https://cdn.discordapp.com/attachments/751084389315903538/901967703219265597/unknown.png)
+![Cliente2](https://cdn.discordapp.com/attachments/751084389315903538/901967563469226095/unknown.png)
+![Cliente3](https://cdn.discordapp.com/attachments/751084389315903538/901967385060339792/unknown.png)
 
 # Caso de Uso: Fornecedor
 * Feito por João Paulo Bulhões Pequeno

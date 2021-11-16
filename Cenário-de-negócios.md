@@ -131,6 +131,4 @@ Ator                               | Sistema
    * Composição: Boleto, cartão e TED.
 
 ### Diagrama de Sequência
-* Cliente: 
-   * Realiza pedido:
 ![diagramadesequencia](https://media.discordapp.net/attachments/906931988890546217/910139334160703528/unknown.png)

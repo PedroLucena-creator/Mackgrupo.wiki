@@ -132,3 +132,4 @@ Ator                               | Sistema
 
 ### Diagrama de Sequência
 ![diagramadesequencia](https://media.discordapp.net/attachments/906931988890546217/910139334160703528/unknown.png)
+![diagramasequencia](https://cdn.discordapp.com/attachments/906931988890546217/910183424474615818/unknown.png)

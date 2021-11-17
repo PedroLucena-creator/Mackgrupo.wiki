@@ -131,5 +131,6 @@ Ator                               | Sistema
    * Composição: Boleto, cartão e TED.
 
 ### Diagrama de Sequência
+* Feito por Cássio Luis Junqueira Mellem Filho; João Paulo Bulhões Pequeno; Pedro Lopes de Lucena
 ![diagramadesequencia](https://media.discordapp.net/attachments/906931988890546217/910139334160703528/unknown.png)
 ![diagramasequencia](https://cdn.discordapp.com/attachments/906931988890546217/910183424474615818/unknown.png)

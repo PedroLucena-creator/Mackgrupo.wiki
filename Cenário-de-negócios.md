@@ -63,3 +63,16 @@ Transportadora
 * Sem produto no estoque:
 
 ![f_alternativo](https://cdn.discordapp.com/attachments/750814033527046204/912451685513834526/unknown.png)
+
+## Envia o Produto:
+* Feito por: Cássio Luis Junqueira Mellem Filho
+* Ator: Transportadora
+* Pré-condição: Ter o produto.
+* Pós-condição: Produto chega na casa do cliente.
+## Fluxo Principal:
+![f_principal](https://cdn.discordapp.com/attachments/750814033527046204/912452059029209128/unknown.png)
+
+## Fluxo Alternativo:
+* Endereço não corresponde com o cadastro do cliente:
+
+![f_alternativo](https://cdn.discordapp.com/attachments/750814033527046204/912452328655835136/unknown.png)

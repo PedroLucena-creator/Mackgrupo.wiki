@@ -58,3 +58,8 @@ Transportadora
 * Pós-condição: Levar o produto para transportadora.
 ## Fluxo Principal:
 ![f_principal](https://cdn.discordapp.com/attachments/750814033527046204/912451576340307988/unknown.png)
+
+## Fluxo Alternativo:
+* Sem produto no estoque:
+
+![f_alternativo](https://cdn.discordapp.com/attachments/750814033527046204/912451685513834526/unknown.png)

@@ -5,3 +5,14 @@ Nosso objetivo é tornar o consumo de eletrônicos mais prático, realizando-o d
 Cliente
 Fornecedor
 Transportadora
+
+# Atividades do Negócio:
+1. Cliente entra no site.
+2. Cliente faz o cadastro no site.
+3. Cliente escolhe os produtos.
+4. Fornecedor verifica se há no estoque.
+5. Cliente realiza o pagamento.
+6. Fornecedor recebe o pedido.
+7. Fornecedor separa os produtos.
+8. Fornecedor leva os produtos para a transportadora.
+9. Transportadora envia os produtos para o cliente.

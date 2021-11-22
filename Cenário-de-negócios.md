@@ -50,3 +50,11 @@ Transportadora
 * Falha na compra: 
 
 ![f__alternativo](https://cdn.discordapp.com/attachments/750814033527046204/912450768890634321/unknown.png)
+
+## Fornece o Produto:
+* Feito por: João Paulo Bulhões Pequeno
+* Ator: Fornecedor
+* Pré-condição: Ter o produto no estoque.
+* Pós-condição: Levar o produto para transportadora.
+## Fluxo Principal:
+![f_principal](https://cdn.discordapp.com/attachments/750814033527046204/912451576340307988/unknown.png)

@@ -33,4 +33,4 @@ Transportadora
 * Transportadora:
     * Entrega os produtos: Ao receber os produtos, a transportadora os entrega no endereço do comprador.
 
-![tabela](https://cdn.discordapp.com/attachments/750814033527046204/912448630332477450/unknown.png)
+![tabela](https://cdn.discordapp.com/attachments/750814033527046204/912449013192720384/unknown.png)

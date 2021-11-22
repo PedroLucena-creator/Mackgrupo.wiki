@@ -79,3 +79,20 @@ Transportadora
 
 # Diagrama de classe de Domínio:
 ![diagrama](https://media.discordapp.net/attachments/750814033527046204/912452376575746168/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3735313038343338393331353930333533382f3839343331343737333933303437353535302f756e6b6e6f776e2e706e67.png?width=732&height=433)
+
+# Dicionário de Dados:
+* Cliente:
+      * Atributos: Email, endereço, nome, senha e identidade.
+      * Associação: Faz um pedido, realiza o pagamento e recebe a entrega da transportadora.
+* Pedido:
+      * Atributos: Preço, número e produto.
+      * Associação: Envia ao fornecedor, gera um pagamento.
+* Fornecedor:
+      * Atributos: Nome, email, número do estoque.
+      * Associação: Recebe o pedido e fornece para a transportadora.
+* Transportadora:
+     * Atributos: CNPJ
+     * Associação: Recebe os produtos do fornecedor e os envia para o endereço do cliente.
+* Pagamento:
+     * Atributos: Valor e produtos.
+     * Composição: Boleto, cartão e TED.

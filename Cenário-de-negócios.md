@@ -49,4 +49,4 @@ Transportadora
 
 * Falha na compra: 
 
-![f__alternativo](https://cdn.discordapp.com/attachments/750814033527046204/912450410944532500/unknown.png)
+![f__alternativo](https://cdn.discordapp.com/attachments/750814033527046204/912450768890634321/unknown.png)

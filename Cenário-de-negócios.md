@@ -32,3 +32,5 @@ Transportadora
     * Envia os produtos para a transportadora: O fornecedor separa os produtos e leva para a transportadora.
 * Transportadora:
     * Entrega os produtos: Ao receber os produtos, a transportadora os entrega no endereço do comprador.
+
+![tabela](https://cdn.discordapp.com/attachments/750814033527046204/912448630332477450/unknown.png)

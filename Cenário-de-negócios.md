@@ -34,6 +34,7 @@ Transportadora
     * Entrega os produtos: Ao receber os produtos, a transportadora os entrega no endereço do comprador.
 
 # Especificação de casos de uso:
+## Realiza Pedido:
 * Feito por: Pedro Lopes de Lucena
 * Ator: Cliente
 * Pré-condição: Cliente deve estar cadastrado no site

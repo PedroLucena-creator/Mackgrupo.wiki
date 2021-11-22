@@ -39,7 +39,8 @@ Transportadora
 * Ator: Cliente
 * Pré-condição: Cliente deve estar cadastrado no site
 * Pós-condição: Produto entregue na casa do cliente
-
+## Fluxo Principal:
 ![tabela](https://cdn.discordapp.com/attachments/750814033527046204/912449013192720384/unknown.png)
 
+## Fluxo Alternativo:
 

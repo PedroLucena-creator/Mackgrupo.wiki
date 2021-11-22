@@ -89,7 +89,7 @@ Ator                               | Sistema
 1-Fornecedora faz o inventário do estoque | 2-Sistema baixa o inventário para o site
 3-Fornecedora recebe o pedido do cliente | 4-Sistema informa ao cliente que não tem o produto
 
-## Transporte:
+## Envia o produto:
 * Feito por Cássio Luis Junqueira Mellem Filho
 * Ator: Transportadora
 * Pré-condição: Ter o produto.

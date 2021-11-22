@@ -96,3 +96,10 @@ Transportadora
 * Pagamento:
     * Atributos: Valor e produtos.
     * Composição: Boleto, cartão e TED.
+
+# Diagrama de Sequência:
+## Caso de uso: Realiza Pedido
+* Feito por Pedro Lopes de Lucena
+
+![diagrama](https://cdn.discordapp.com/attachments/906931988890546217/912439756556746792/unknown.png)
+

@@ -16,3 +16,6 @@ Transportadora
 7. Fornecedor separa os produtos.
 8. Fornecedor leva os produtos para a transportadora.
 9. Transportadora envia os produtos para o cliente.
+
+# Fluxograma do Negócio:
+![fluxograma](https://cdn.discordapp.com/attachments/750814033527046204/912446922999074816/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3639363535333839373535363138313131352f3838313637323239363430343736323637352f756e6b6e6f776e2e706e67.png)

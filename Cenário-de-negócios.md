@@ -103,6 +103,16 @@ Nosso objetivo é tornar o consumo de eletrônicos mais prático, realizando-o d
 
 ![diagrama](https://cdn.discordapp.com/attachments/906931988890546217/912439756556746792/unknown.png)
 
+## Caso de uso: Fornece o produto
+* Feito por Feito por João Paulo Bulhões Pequeno
+
+![diagrama](https://cdn.discordapp.com/attachments/906931988890546217/912444808830791720/unknown.png)
+
+## Caso de uso: Envia o produto:
+* Feito por Cássio Luis Junqueira Mellem Filho
+
+![diagrama](https://cdn.discordapp.com/attachments/906931988890546217/912457665534361620/unknown.png)
+
 ## Diagrama de Classes de Projeto:
 ### Caso de uso: Realiza Pedido
 * Feito por Pedro Lopes de Lucena

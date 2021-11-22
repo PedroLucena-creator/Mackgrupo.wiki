@@ -26,7 +26,7 @@ Portanto, o mercado de eletrônicos online é um dos ramos mais lucrativos que a
 ![fluxograma](https://cdn.discordapp.com/attachments/696553897556181115/881672296404762675/unknown.png)
 
 ### Fluxograma de Casos de Uso
-![fluxograma](https://cdn.discordapp.com/attachments/756247707118469300/889242773327314994/unknown.png)
+![fluxograma](https://media.discordapp.net/attachments/906931988890546217/912435136400883712/unknown.png)
 
 ***
 ## Dicionário de dados:

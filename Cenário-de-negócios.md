@@ -76,3 +76,6 @@ Transportadora
 * Endereço não corresponde com o cadastro do cliente:
 
 ![f_alternativo](https://cdn.discordapp.com/attachments/750814033527046204/912452328655835136/unknown.png)
+
+# Diagrama de classe de Domínio:
+![diagrama](https://media.discordapp.net/attachments/750814033527046204/912452376575746168/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3735313038343338393331353930333533382f3839343331343737333933303437353535302f756e6b6e6f776e2e706e67.png?width=732&height=433)

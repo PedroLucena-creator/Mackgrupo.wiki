@@ -132,6 +132,8 @@ Ator                               | Sistema
 
 # Diagrama de Sequência
 ### Caso de uso: Realiza Pedido
+* Feito por Pedro Lopes de Lucena
+
 ![diagramadesequencia](https://media.discordapp.net/attachments/906931988890546217/910139334160703528/unknown.png)
 ![diagramasequencia](https://media.discordapp.net/attachments/906931988890546217/912432590382829639/unknown.png)
 * Feito por Pedro Lopes de Lucena

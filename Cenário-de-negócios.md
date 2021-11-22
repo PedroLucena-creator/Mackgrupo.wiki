@@ -33,4 +33,12 @@ Transportadora
 * Transportadora:
     * Entrega os produtos: Ao receber os produtos, a transportadora os entrega no endereço do comprador.
 
+# Especificação de casos de uso:
+* Feito por: Pedro Lopes de Lucena
+* Ator: Cliente
+* Pré-condição: Cliente deve estar cadastrado no site
+* Pós-condição: Produto entregue na casa do cliente
+
 ![tabela](https://cdn.discordapp.com/attachments/750814033527046204/912449013192720384/unknown.png)
+
+

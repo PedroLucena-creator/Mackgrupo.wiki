@@ -111,7 +111,7 @@ Nosso objetivo é tornar o consumo de eletrônicos mais prático, realizando-o d
 ## Caso de uso: Envia o produto:
 * Feito por Cássio Luis Junqueira Mellem Filho
 
-![diagrama](https://cdn.discordapp.com/attachments/906931988890546217/912457665534361620/unknown.png)
+![diagrama](https://cdn.discordapp.com/attachments/534542243701456896/915778431466229760/diagrama_sequencia.png)
 
 ## Diagrama de Classes de Projeto:
 ### Caso de uso: Realiza Pedido
@@ -127,4 +127,5 @@ Nosso objetivo é tornar o consumo de eletrônicos mais prático, realizando-o d
 ### Caso de uso: Envia o Produto
 * Feito por Cássio Luis Junqueira Mellem Filho
 
-![diagrama](https://cdn.discordapp.com/attachments/906931988890546217/912460750608556062/unknown.png)
+![diagrama](https://cdn.discordapp.com/attachments/534542243701456896/915778431667540028/diagrama_sequencia_completo.png)
+![diagrama](https://cdn.discordapp.com/attachments/534542243701456896/915785194492026900/dasojdas.png)
